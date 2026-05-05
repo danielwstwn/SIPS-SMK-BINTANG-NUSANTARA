@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg-main);
+    color: var(--text-dark);
+}
+
+h1, h2, h3, h4 { color: var(--primary); }
+a { text-decoration: none; }
+
+/* UTILITIES */
+.flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.fs-sm { font-size: 0.85rem; }
+.text-muted { color: var(--text-muted); }
+.fw-medium { font-weight: 500; }
+.fw-bold { font-weight: 600; }
+.text-center { text-align: center; }
+.page-title { font-size: 22px; font-weight: 700; color: var(--primary); margin-bottom: 16px; }
+
+/* ANIMATIONS */
+.fade-in-left { animation: fadeInLeft 0.6s ease-out forwards; }
+.fade-in-right { animation: fadeInRight 0.6s ease-out forwards; }
+@keyframes fadeInLeft { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }

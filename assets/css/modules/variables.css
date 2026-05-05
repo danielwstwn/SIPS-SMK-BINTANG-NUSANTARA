@@ -1,0 +1,14 @@
+:root {
+    --primary: #1e3c72;
+    --primary-hover: #2a5298;
+    --bg-main: #f4f6f9;
+    --bg-surface: #ffffff;
+    --text-dark: #1f2937;
+    --text-muted: #6b7280;
+    --border-color: #e5e7eb;
+    --input-focus: rgba(30, 60, 114, 0.15);
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
